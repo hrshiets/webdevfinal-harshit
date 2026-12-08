@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Kishori Cosmetic Store | Pipariya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>Cement Road, Pipariya (In front of Rangji Sweets)</div>
+      <div id="storeStatus">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Open daily, 10:00 AM to 8:00 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-title">Shri Kishori Cosmetic Store</span>
+        <span class="brand-sub">Cosmetics, Skincare &amp; Bangles · Pipariya</span>
+      </a>
+
+      <nav id="mainNav">
+        <a href="#makeup">Makeup</a>
+        <a href="#skincare">Skincare</a>
+        <a href="#bangles">Bangles</a>
+        <a href="#about">About</a>
+        <a href="#visit">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="list-btn" id="openDrawerBtn" type="button">Visit List (<span id="listCount">0</span>)</button>
+        <button class="menu-toggle" id="menuToggle" type="button">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Serving Pipariya for Over 2 Years</p>
+          <h1>Everyday cosmetics, trusted skincare and traditional bangles under one roof.</h1>
+          <p class="hero-copy">
+            Shri Kishori Cosmetic Store stocks genuine daily makeup, simple skincare essentials and matching glass and bridal bangles right on Cement Road in Pipariya. Walk in anytime between 10:00 AM and 8:00 PM to check shades in person.
+          </p>
+          <div class="hero-links">
+            <a href="#makeup" class="btn-primary">Browse Products</a>
+            <a href="#skincare" class="btn-outline">Daily Skincare</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h2>Store Snapshot</h2>
+          <div class="info-row">
+            <span class="info-label">Location</span>
+            Cement Road, Pipariya, in front of Rangji Sweets
+          </div>
+          <div class="info-row">
+            <span class="info-label">Opening Hours</span>
+            10:00 AM to 8:00 PM
+          </div>
+          <div class="info-row">
+            <span class="info-label">Shopping Mode</span>
+            In-store visits only (no home delivery)
+          </div>
+          <div class="info-row">
+            <span class="info-label">Phone &amp; WhatsApp</span>
+            <a href="tel:+916268647094">6268647094</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="makeup">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Makeup Counter</p>
+            <h2>Everyday Makeup Brands</h2>
+            <p class="section-note">Genuine stock from popular everyday brands that are easy to use and easy to shade-match at the counter.</p>
+          </div>
+          <div class="filter-bar" id="makeupFilters">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="face" type="button">Face</button>
+            <button class="filter-btn" data-filter="lips" type="button">Lips</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="makeupGrid">
+          <article class="product-card" data-category="face">
+            <div class="product-body">
+              <span class="product-brand">Maybelline New York</span>
+              <h3 class="product-name">Fit Me Matte + Poreless Foundation</h3>
+              <p class="product-desc">Lightweight daily foundation with a smooth matte finish suited for Indian skin tones.</p>
+              <div class="product-footer">
+                <span class="product-tag">Multiple shades</span>
+                <button class="add-btn" data-item="Maybelline Fit Me Foundation" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lips">
+            <div class="product-body">
+              <span class="product-brand">Maybelline New York</span>
+              <h3 class="product-name">ColorSensational Lip Color</h3>
+              <p class="product-desc">Creamy everyday lipstick available in reds, plums, browns and soft daily pinks.</p>
+              <div class="product-footer">
+                <span class="product-tag">Cream &amp; matte</span>
+                <button class="add-btn" data-item="Maybelline ColorSensational Lipstick" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="face">
+            <div class="product-body">
+              <span class="product-brand">Maybelline New York</span>
+              <h3 class="product-name">Fit Me Liquid Concealer</h3>
+              <p class="product-desc">Easy-to-blend under-eye and spot concealer for quick daily wear and festive touch-ups.</p>
+              <div class="product-footer">
+                <span class="product-tag">Natural coverage</span>
+                <button class="add-btn" data-item="Maybelline Fit Me Concealer" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="face">
+            <div class="product-body">
+              <span class="product-brand">Swiss Beauty</span>
+              <h3 class="product-name">Real Make-Up Base Highlighting Primer</h3>
+              <p class="product-desc">Smooths the skin before foundation and adds a soft golden glow for weddings and functions.</p>
+              <div class="product-footer">
+                <span class="product-tag">30 ml tube</span>
+                <button class="add-btn" data-item="Swiss Beauty Highlighting Primer" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skincare" class="band-warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Daily Skincare</p>
+            <h2>Simple, Reliable Skincare</h2>
+            <p class="section-note">Everyday cleansers, moisturizers and makeup removers stocked fresh for all skin types.</p>
+          </div>
+          <div class="filter-bar" id="skincareFilters">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="cleanser" type="button">Cleansers</button>
+            <button class="filter-btn" data-filter="moisturizer" type="button">Moisturizers</button>
+            <button class="filter-btn" data-filter="toner" type="button">Toners &amp; Water</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="skincareGrid">
+          <article class="product-card" data-category="cleanser">
+            <div class="product-body">
+              <span class="product-brand">Cetaphil</span>
+              <h3 class="product-name">Daily Facial Cleanser</h3>
+              <p class="product-desc">Mild, non-irritating face cleanser that removes excess oil and dirt without drying out skin.</p>
+              <div class="product-footer">
+                <span class="product-tag">Daily face wash</span>
+                <button class="add-btn" data-item="Cetaphil Daily Facial Cleanser" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="moisturizer">
+            <div class="product-body">
+              <span class="product-brand">Nivea</span>
+              <h3 class="product-name">Nivea Soft Light Moisturizing Cream</h3>
+              <p class="product-desc">Fast-absorbing cream with Vitamin E and Jojoba oil for face, hands and body.</p>
+              <div class="product-footer">
+                <span class="product-tag">Tub &amp; tube sizes</span>
+                <button class="add-btn" data-item="Nivea Soft Moisturizing Cream" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="toner">
+            <div class="product-body">
+              <span class="product-brand">Garnier</span>
+              <h3 class="product-name">Micellar Cleansing Water</h3>
+              <p class="product-desc">Gentle all-in-one makeup remover that lifts waterproof kajal, lipstick and daily dust cleanly.</p>
+              <div class="product-footer">
+                <span class="product-tag">No rinse needed</span>
+                <button class="add-btn" data-item="Garnier Micellar Cleansing Water" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="toner">
+            <div class="product-body">
+              <span class="product-brand">Neutrogena</span>
+              <h3 class="product-name">Oil-Free Triple-Action Toner</h3>
+              <p class="product-desc">Helps control excess shine and keeps pores clear for oily and acne-prone skin.</p>
+              <div class="product-footer">
+                <span class="product-tag">Oil-free care</span>
+                <button class="add-btn" data-item="Neutrogena Oil-Free Toner" type="button">+ Visit List</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bangles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Bangle Counter</p>
+            <h2>Glass, Velvet &amp; Bridal Bangles</h2>
+            <p class="section-note">Bring your saree or suit dupatta along to match colors properly at the shop. Available in standard sizes 2.2, 2.4, 2.6 and 2.8.</p>
+          </div>
+        </div>
+
+        <div class="bangle-grid">
+          <div class="bangle-card">
+            <div>
+              <h3>Daily Wear Glass Bangles</h3>
+              <p>Plain, cut-work and subtle zari-bordered glass bangles in dozens of shades for everyday wear and festive pujas.</p>
+              <div class="swatches" aria-label="Popular shades">
+                <span class="swatch swatch-maroon" title="Maroon"></span>
+                <span class="swatch swatch-emerald" title="Emerald Green"></span>
+                <span class="swatch swatch-mustard" title="Mustard Gold"></span>
+                <span class="swatch swatch-pink" title="Rani Pink"></span>
+              </div>
+            </div>
+            <div class="size-note">
+              <span>Sizes 2.2 to 2.8</span>
+              <button class="add-btn" data-item="Daily Wear Glass Bangles" type="button">+ Visit List</button>
+            </div>
+          </div>
+
+          <div class="bangle-card">
+            <div>
+              <h3>Velvet &amp; Metal Mix Sets</h3>
+              <p>Soft velvet bangles paired with antique gold-finish kadas for weddings, Teej, Karwa Chauth and family functions.</p>
+              <div class="swatches" aria-label="Popular shades">
+                <span class="swatch swatch-wine" title="Wine Velvet"></span>
+                <span class="swatch swatch-blue" title="Royal Blue"></span>
+                <span class="swatch swatch-gold" title="Antique Gold"></span>
+                <span class="swatch swatch-sindoori" title="Sindoori Red"></span>
+              </div>
+            </div>
+            <div class="size-note">
+              <span>Custom matching available</span>
+              <button class="add-btn" data-item="Velvet & Metal Bangle Set" type="button">+ Visit List</button>
+            </div>
+          </div>
+
+          <div class="bangle-card">
+            <div>
+              <h3>Bridal Chooda &amp; Kundan Kadas</h3>
+              <p>Traditional red and maroon bridal sets along with stone-work kadas picked to match wedding lehengas and sarees.</p>
+              <div class="swatches" aria-label="Popular shades">
+                <span class="swatch swatch-bridal" title="Bridal Red"></span>
+                <span class="swatch swatch-pearl" title="Pearl Gold"></span>
+                <span class="swatch swatch-ivory" title="Ivory"></span>
+              </div>
+            </div>
+            <div class="size-note">
+              <span>In-store fitting</span>
+              <button class="add-btn" data-item="Bridal Chooda & Kadas" type="button">+ Visit List</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="band-warm">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About the Shop</p>
+          <h2 class="about-heading">A family-run cosmetic store in Pipariya</h2>
+          <p>
+            Shri Kishori Cosmetic Store has been serving customers on Cement Road, right in front of Rangji Sweets, for more than two years. Run as a family shop, we focus on keeping original everyday cosmetics, basic skincare and fresh bangle stock at fair local prices.
+          </p>
+          <p>
+            Because makeup shades and bangle sizes are best checked in person, we operate strictly as a walk-in store with no home delivery. Whether you need a single everyday moisturizer or a full bridal bangle set, you can take your time at the counter.
+          </p>
+        </div>
+
+        <div class="about-list">
+          <h3>What You Will Find Inside</h3>
+          <ul>
+            <li>Sealed, genuine products from well-known cosmetic and skincare brands</li>
+            <li>Matching assistance for sarees, suits and bridal outfits</li>
+            <li>Everyday essentials alongside wedding season stock</li>
+            <li>Straightforward pricing with no middlemen</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Visit the Shop</p>
+            <h2>Store Details &amp; Contact</h2>
+          </div>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-box">
+            <h3>Address</h3>
+            <p>Shri Kishori Cosmetic Store</p>
+            <p>Cement Road, Pipariya, Madhya Pradesh</p>
+            <p>Right in front of Rangji Sweets</p>
+          </div>
+
+          <div class="visit-box">
+            <h3>Store Timings</h3>
+            <p>Open 10:00 AM to 8:00 PM</p>
+            <p>Walk-in shopping only. Home delivery is not available.</p>
+          </div>
+
+          <div class="visit-box">
+            <h3>Call or WhatsApp</h3>
+            <p>Have a quick question about a product or bangle size before visiting?</p>
+            <a class="phone-link" href="tel:+916268647094">+91 62686 47094</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">Shri Kishori Cosmetic Store</div>
+      <div>Cement Road, Pipariya (In front of Rangji Sweets) · Open 10:00 AM to 8:00 PM</div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="visitDrawer" aria-label="In-store Visit List">
+    <div class="drawer-head">
+      <h3>Your Visit List</h3>
+      <button class="close-btn" id="closeDrawerBtn" type="button">Close</button>
+    </div>
+    <div class="drawer-body" id="drawerItems">
+      <p class="drawer-empty">No items saved yet. Tap "+ Visit List" on any product to remember what you want to check in the shop.</p>
+    </div>
+    <div class="drawer-foot">
+      <p>In-store shopping only. You can send this list on WhatsApp to check availability before you visit.</p>
+      <a href="#" class="btn-primary" id="whatsappListBtn" target="_blank" rel="noopener">Check on WhatsApp</a>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
